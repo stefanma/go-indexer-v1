@@ -1,0 +1,18 @@
+rpc_endpoint: "https://ethereum-rpc.publicnode.com"
+ws_rpc_url: ""
+start_block: 0
+batch_size: 100
+concurrency: 8
+confirmations: 6
+poll_interval: "3s"
+receipt_parallel: 16
+
+store_backend: "file"
+store_path: "data/indexer_state.dev.json"
+postgres_dsn: "postgres://postgres:postgres@127.0.0.1:5432/indexer?sslmode=disable"
+
+http_addr: ":8080"
+rpc_timeout: "15s"
+
+kafka_brokers: ""
+kafka_topic: "evm.indexed.blocks.dev"

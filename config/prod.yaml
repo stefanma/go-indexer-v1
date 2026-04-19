@@ -1,0 +1,18 @@
+rpc_endpoint: "https://your-production-rpc"
+ws_rpc_url: "wss://your-production-ws-rpc"
+start_block: 0
+batch_size: 300
+concurrency: 24
+confirmations: 12
+poll_interval: "2s"
+receipt_parallel: 48
+
+store_backend: "postgres"
+store_path: "data/indexer_state.prod.json"
+postgres_dsn: "postgres://indexer:indexer@postgres:5432/indexer?sslmode=disable"
+
+http_addr: ":8080"
+rpc_timeout: "20s"
+
+kafka_brokers: "kafka:29092"
+kafka_topic: "evm.indexed.blocks"
